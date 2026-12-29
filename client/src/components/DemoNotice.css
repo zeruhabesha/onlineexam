@@ -1,0 +1,26 @@
+/* Pinned to the bottom of the screen on every page, clear of any fixed header. */
+.demo-notice {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2000;
+  padding: 10px 16px;
+  background: #ffd84d;
+  color: #1f1f1f;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Leaves room so the notice never covers the end of a page. */
+#root {
+  padding-bottom: 48px;
+}
+
+@media (max-width: 600px) {
+  #root {
+    padding-bottom: 84px;
+  }
+}

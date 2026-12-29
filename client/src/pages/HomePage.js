@@ -15,8 +15,8 @@ const HomePage = () => {
   const images = [
     {
       image: 'https://moe.gov.et/storage/Slide/std2_1617878215.jpg',
-      text: 'Welcome to Minsitry of Education Website',
-      subtitle: ' FDRE Ministry of Education is a Governmental Organization Headquartered in Arada sub-city, Addis Abab, Ethiopia'
+      text: 'Welcome to Ministry of Education Website',
+      subtitle: ' FDRE Ministry of Education is a Governmental Organization Headquartered in Arada sub-city, Addis Ababa, Ethiopia'
     },
     {
       image: process.env.PUBLIC_URL + '/images/pc.jpg',
