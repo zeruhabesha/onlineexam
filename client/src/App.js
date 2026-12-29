@@ -26,6 +26,7 @@ import Layout from './components/Layout';
 import Modal from 'react-modal';
 import DashboardStud from './components/DashboardStud';
 import ExamScore from './components/ExamScore';
+import DemoNotice from './components/DemoNotice';
 
 function App() {
   library.add(fas);
@@ -110,6 +111,7 @@ function App() {
           />
         </Routes>
       </Router>
+      <DemoNotice />
     </Provider>
   );
 }
